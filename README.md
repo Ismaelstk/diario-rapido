@@ -2,4 +2,4 @@
 
 Autoria: Ismael Marques.
 
-Site: https://ismaelstk.github.io/analise-de-diario/
+Site: https://ismaelstk.github.io/diario-rapido/
