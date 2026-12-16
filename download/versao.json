@@ -1,10 +1,10 @@
 {
- "versao": "1.10.0",
+ "versao": "1.10.1",
  "novidades": [
   {
-   "versao": "1.10.0",
+   "versao": "1.10.1",
    "data": "16/12/2026",
-   "texto": "Aba Reprovados: alunos com média abaixo de 6,0 no Relatório alunos reprovados e pedido de correção das notas para cada professor. Os reprovados no conselho final não contam."
+   "texto": "Aba Reprovados: alunos com média abaixo de 6,0 no Relatório alunos reprovados e pedido de correção das notas para cada professor. Os reprovados pelo conselho de classe aparecem com tarja e não contam."
   },
   {
    "versao": "1.9.1",
