@@ -1,6 +1,11 @@
 {
- "versao": "1.9.0",
+ "versao": "1.9.1",
  "novidades": [
+  {
+   "versao": "1.9.1",
+   "data": "16/12/2026",
+   "texto": "Conteúdos: lê todas as páginas da lista de aulas (o Elysium mostra 10 aulas por página)."
+  },
   {
    "versao": "1.9.0",
    "data": "16/12/2026",
