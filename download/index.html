@@ -30,12 +30,13 @@ small{display:block;margin-top:28px;color:var(--muted);font-size:12px}
 <main>
   <h1>ANÁLISE RÁPIDA DO DIÁRIO</h1>
   <p class="autor">por <a href="https://www.instagram.com/ismael_marquess" target="_blank" rel="noopener"><strong>ISMAEL MARQUES</strong></a></p>
-  <p>Favorito indisponível.</p>
-  <button type="button" class="btn" id="favorito" disabled>ANÁLISE RÁPIDA DO DIÁRIO</button>
+  <p>Arraste o botão para a barra de favoritos.</p>
+  <a class="btn" id="favorito" draggable="true" href="javascript:alert%28%27N%C3%A3o%20foi%20poss%C3%ADvel%20abrir%20o%20Di%C3%A1rio%20R%C3%A1pido.%20Entre%20em%20contato%20com%20o%20respons%C3%A1vel.%27%29%3Bvoid%280%29%3B">ANÁLISE RÁPIDA DO DIÁRIO</a>
   
   <small>versão 1.10.1</small>
   
 </main>
 
+<script>document.getElementById('favorito').addEventListener('click',event=>event.preventDefault());</script>
 </body>
 </html>
