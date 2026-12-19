@@ -2,41 +2,22 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ANÁLISE RÁPIDA DO DIÁRIO</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>O Diário Rápido mudou para o MIRA</title>
 <style>
-:root{--ink:#14295a;--muted:#7a8499;--line:#e4e8ef;--blue:#2f5fd0}
 *{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;display:grid;place-items:start center;background:#fff;color:var(--ink);font:15px/1.5 system-ui,"Segoe UI",sans-serif;padding:24px 16px}
-main{width:100%;max-width:380px;text-align:center;margin:8vh 0 24px}
-h1{font-size:22px;letter-spacing:.5px;margin:0 0 6px}
-p{margin:0 0 28px;color:var(--muted)}
-a.btn{display:block;padding:13px 16px;border-radius:12px;text-decoration:none;font-weight:700;letter-spacing:.4px;background:var(--blue);color:#fff;cursor:grab}
-a.btn:hover{background:#2551b8}
-#aviso{display:none;margin-top:12px;color:#8a5d0b;font-size:13px}
-.autor{margin:0 0 18px;font-size:13px;color:var(--muted)}.autor strong{font-weight:650;letter-spacing:.5px;color:var(--ink)}.autor a{text-decoration:none}.autor a:hover strong{text-decoration:underline}
-small{display:block;margin-top:28px;color:var(--muted);font-size:12px}
-.novidades{margin-top:28px;text-align:left;border-top:1px solid var(--line);padding-top:18px}
-.novidades h2{font-size:13px;letter-spacing:.5px;margin:0 0 10px;text-align:center}
-.novidades dl{margin:0;font-size:13px}
-.novidades dt{font-weight:650;margin-top:10px}.novidades dt span{font-weight:400;color:var(--muted)}
-.novidades dd{margin:2px 0 0;color:var(--muted)}
-.novidades p{margin:0;text-align:center}
-.novidades .aviso-atualizar{margin-top:14px;font-size:12px}
+body{margin:0;padding:24px;background:#F6F5EE;color:#0F2461;font:1rem/1.6 system-ui,sans-serif}
+main{max-width:540px;margin:8vh auto 0;padding:clamp(20px,6vw,38px);background:#fff;border:1px solid #DFDACD;border-top:4px solid #E8B800;border-radius:14px}
+h1{font-size:clamp(1.35rem,5vw,1.75rem);line-height:1.2;margin:0}
+a{display:inline-block;margin-top:8px;padding:11px 16px;border-radius:9px;background:#1A3A8F;color:#fff;font-weight:700;text-decoration:none}
+a:focus-visible{outline:3px solid #E8B800;outline-offset:3px}
 </style>
 </head>
 <body>
 <main>
-  <h1>ANÁLISE RÁPIDA DO DIÁRIO</h1>
-  <p class="autor">por <a href="https://www.instagram.com/ismael_marquess" target="_blank" rel="noopener"><strong>ISMAEL MARQUES</strong></a></p>
-  <p>Arraste o botão para a barra de favoritos.</p>
-  <a class="btn" id="favorito" draggable="true" href="javascript:alert%28%27N%C3%A3o%20foi%20poss%C3%ADvel%20abrir%20o%20Di%C3%A1rio%20R%C3%A1pido.%20Entre%20em%20contato%20com%20Ismael%20Marques.%27%29%3Bvoid%280%29%3B">ANÁLISE RÁPIDA DO DIÁRIO</a>
-  
-  <small>versão 1.10.1</small>
-  
+  <h1>O Diário Rápido mudou para o MIRA</h1>
+  <p>Com a atualização do site do Elysium, a leitura rápida do diário passa a ser distribuída pelo MIRA. Entre com sua conta de gestão do MIRA para instalar o novo favorito. Ele carrega a versão mais recente publicada pelo MIRA a cada abertura.</p>
+  <a href="https://sistemamira.app/diario_rapido.html">Acessar o Diário Rápido no MIRA</a>
 </main>
-
-<script>document.getElementById('favorito').addEventListener('click',event=>event.preventDefault());</script>
 </body>
 </html>
